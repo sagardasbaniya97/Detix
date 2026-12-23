@@ -27,3 +27,5 @@ Never share private keys or wallet recovery phrases.
 Verify smart contract interactions before confirming transactions.
 Keep project dependencies updated.
 📬 Contact & Support
+
+If you find a bug or have a suggestion, please open an issue in this repository.
